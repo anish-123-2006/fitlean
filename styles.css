@@ -931,6 +931,11 @@ h4 {
     flex-wrap: wrap;
   }
 
+  .hero-media img {
+    min-height: 210px;
+    max-height: 36vh;
+  }
+
   .review-slider {
     min-height: 210px;
   }
